@@ -71,7 +71,7 @@ impl FromStr for Availability {
     fn from_str(s: &str) -> Result<Self> {
         match s.trim().to_ascii_lowercase().as_str() {
             "available" | "free" => Ok(Availability::Available),
-            // `unavailable` is what the PHP and Python siblings call this state.
+            // `unavailable` is what several other WHOIS libraries call this state.
             "registered" | "unavailable" | "taken" => Ok(Availability::Registered),
             "premium" => Ok(Availability::Premium),
             "reserved" | "restricted" => Ok(Availability::Reserved),

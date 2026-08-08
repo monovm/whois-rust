@@ -228,11 +228,11 @@ mod tests {
 
     #[test]
     fn idn_suffix_resolves_through_either_spelling() {
-        let provider = Fixed::new(&["xn--mgba3a4f16a"]);
-        for input in ["example.ایران", "example.xn--mgba3a4f16a"] {
+        let provider = Fixed::new(&["xn--p1ai"]);
+        for input in ["example.рф", "example.xn--p1ai"] {
             let name = DomainName::parse(input).unwrap();
             let resolved = provider.resolve(&name).unwrap();
-            assert_eq!(resolved.tld.ascii(), "xn--mgba3a4f16a");
+            assert_eq!(resolved.tld.ascii(), "xn--p1ai");
         }
     }
 }

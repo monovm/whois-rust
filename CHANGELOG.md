@@ -8,9 +8,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [0.1.0] — 2026-08-05
 
-First release. A ground-up Rust design descended from
-[`monovm/whois-php`](https://github.com/monovm/whois-php), sharing its registry data
-and going considerably further.
+First release. A ground-up Rust design for WHOIS and RDAP lookups with
+availability detection you can audit.
 
 ### Added
 
@@ -18,9 +17,8 @@ and going considerably further.
 
 - `WhoisClient` and `AsyncWhoisClient`, both cheap to clone and safe to share, so one
   cache and one rate limiter serve a whole process.
-- `Checker` and `AsyncChecker` for bulk availability, including the PHP original's
-  most useful behaviour: a name given without a suffix is checked under a list of
-  popular ones.
+- `Checker` and `AsyncChecker` for bulk availability: a name given without a
+  suffix is checked under a list of popular ones.
 - `AsyncWhoisClient::lookup_many`, bounded by a configurable concurrency limit,
   returning results in input order.
 
@@ -36,8 +34,8 @@ and going considerably further.
 
 **Registry data**
 
-- 288 curated registry definitions covering 872 suffixes, converted from the upstream
-  PHP list, with WHOIS hosts, per-registry availability wording and behaviour flags.
+- 288 curated registry definitions covering 872 suffixes, with WHOIS hosts,
+  per-registry availability wording and behaviour flags.
 - A snapshot of IANA's RDAP bootstrap registry (RFC 9224), covering about 1200
   suffixes — over 1600 in total when layered with the curated list.
 - `RegistryProvider` implementations for bundled JSON, an arbitrary file, the IANA
@@ -82,42 +80,42 @@ and going considerably further.
   `--explain`, `--json` and `--list-tlds`. Exit status reflects whether queries were
   *answered*, not what the answers were.
 
-### Notable differences from the PHP original
+### Correctness positions
 
-Each of these is a case where following the original would produce a wrong answer:
+Each of these is a case where the approach common among WHOIS libraries produces a
+wrong answer:
 
-- **A non-answer is never availability.** The original classifies rate limiting, a
-  blocked client and a retired port 43 service as available, so a throttled registry
+- **A non-answer is never availability.** Classifying rate limiting, a blocked
+  client or a retired port 43 service as available means a throttled registry
   reports its whole zone as free to register.
 - **Regional IP registry banners are rejected.** A stale server mapping that sends a
   domain query to RIPE or APNIC gets `%ERROR:101: no entries found` back, which every
   availability pattern in existence matches.
-- **`Status: invalid` from DENIC means the name cannot be registered as spelled.** The
-  original reads it as availability.
-- **Registration fields are matched at the start of a line.** The original counts them
-  as substrings anywhere, so the word "Registrar" in a paragraph of Nominet's terms of
+- **`Status: invalid` from DENIC means the name cannot be registered as spelled.** It
+  is easily misread as availability.
+- **Registration fields are matched at the start of a line.** Counting them as
+  substrings anywhere means the word "Registrar" in a paragraph of Nominet's terms of
   service makes a free domain look taken.
-- **A bare `free` and a bare `404` are no longer availability markers.** They match
+- **A bare `free` and a bare `404` are not availability markers.** They match
   "provided for free" in a disclaimer and a street number in an address respectively.
-- **"Fewer than two registration fields" is not availability.** The original's
-  inference holds for a "no match" response and equally for a legal preamble, a
-  truncated read, and every error page ever served. Absence of a record is only read
-  as availability for registries that are known to answer that way, opted into per
-  registry.
+- **"Fewer than two registration fields" is not availability.** That inference holds
+  for a "no match" response and equally for a legal preamble, a truncated read, and
+  every error page ever served. Absence of a record is only read as availability for
+  registries that are known to answer that way, opted into per registry.
 - **Premium and reserved names are distinct from available.** A caller treating them
   as available quotes a price that does not exist.
-- **An empty response is an error.** The original treats it as a lookup result.
+- **An empty response is an error, not a lookup result.**
 
 ### Found by surveying live registries
 
-A sweep over 40 popular suffixes turned up cases no amount of reading the PHP source
+A sweep over 40 popular suffixes turned up cases no amount of reading documentation
 would have; each is fixed and pinned by a fixture recorded from the real server.
 
-- **Three registries put the verdict inside a comment line.** AFNIC answers
-  `%% NOT FOUND`, IRNIC `%ERROR:101: no entries found`, NIC.AT `% nothing found`.
-  Comment lines are filtered out of the general rules on purpose — IRNIC's banner reads
-  `% Available on web at http://whois.nic.ir/` on *every* response, registered ones
-  included — so these are matched against a separate anchored table that cannot match
+- **Some registries put the verdict inside a comment line.** AFNIC answers
+  `%% NOT FOUND`, NIC.AT `% nothing found`, others `%ERROR:101: no entries found`.
+  Comment lines are filtered out of the general rules on purpose — a registry's banner
+  can read `% Available on web at …` on *every* response, registered ones included —
+  so these are matched against a separate anchored table that cannot match
   advertising copy.
 - **JPRS lists every regional IP registry in its `.jp` banner.** Matching
   `whois.arin.net` anywhere in a response made every `.jp` lookup conclude it had

@@ -21,9 +21,9 @@ use crate::error::{DomainError, Error, Result};
 /// ```
 /// use monovm_whois::Tld;
 ///
-/// let tld: Tld = "ایران".parse().unwrap();
-/// assert_eq!(tld.ascii(), "xn--mgba3a4f16a");
-/// assert_eq!(tld.unicode(), "ایران");
+/// let tld: Tld = "рф".parse().unwrap();
+/// assert_eq!(tld.ascii(), "xn--p1ai");
+/// assert_eq!(tld.unicode(), "рф");
 ///
 /// // A leading dot is accepted and dropped, and case is normalised.
 /// assert_eq!(Tld::parse(".CO.UK").unwrap().ascii(), "co.uk");
@@ -193,19 +193,16 @@ mod tests {
 
     #[test]
     fn keeps_both_idn_forms() {
-        let tld = Tld::parse("xn--mgba3a4f16a").unwrap();
-        assert_eq!(tld.ascii(), "xn--mgba3a4f16a");
-        assert_eq!(tld.unicode(), "ایران");
+        let tld = Tld::parse("xn--p1ai").unwrap();
+        assert_eq!(tld.ascii(), "xn--p1ai");
+        assert_eq!(tld.unicode(), "рф");
         assert!(tld.is_idn());
-        assert_eq!(Tld::parse("ایران").unwrap(), tld);
+        assert_eq!(Tld::parse("рф").unwrap(), tld);
     }
 
     #[test]
     fn equality_ignores_spelling() {
-        assert_eq!(
-            Tld::parse("ایران").unwrap(),
-            Tld::parse("XN--MGBA3A4F16A").unwrap()
-        );
+        assert_eq!(Tld::parse("рф").unwrap(), Tld::parse("XN--P1AI").unwrap());
     }
 
     #[test]

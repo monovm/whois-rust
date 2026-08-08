@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate ``data/registries.json`` from the upstream MonoVM definition list.
 
-The upstream file (``monovm/whois-php``, ``dist.whois.json``) is a flat list of
+The upstream file (``dist.whois.json``) is a flat list of
 ``{extensions, uri, available, premium}`` objects. This crate needs a richer
 shape: a WHOIS host and an RDAP endpoint are two different transports for the
 same registry rather than one ``uri`` field, markers are lists, and a few
@@ -101,8 +101,8 @@ def convert(upstream: list[dict]) -> dict:
     added: list[tuple[str, int]] = []
 
     # Upstream carries a handful of TLDs defined by two different entries
-    # (".co.id" under both the Indonesian and a generic record). The PHP loader
-    # builds a dictionary keyed by extension, so the last definition silently
+    # (".co.id" under both the Indonesian and a generic record). Upstream loaders
+    # build a dictionary keyed by extension, so the last definition silently
     # wins; keep that resolution but surface it instead of hiding it.
     owner: dict[str, int] = {}
     conflicts: list[tuple[str, int, int]] = []

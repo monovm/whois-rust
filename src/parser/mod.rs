@@ -1,7 +1,7 @@
 //! Turning a response into a [`WhoisRecord`].
 //!
-//! The PHP and Python siblings return the server's text and stop there, which
-//! leaves every caller writing the same fragile string search for an expiry date.
+//! Most WHOIS libraries return the server's text and stop there, which leaves
+//! every caller writing the same fragile string search for an expiry date.
 //! This module does that once, badly-behaved registries included.
 //!
 //! # Strategy, not a switch

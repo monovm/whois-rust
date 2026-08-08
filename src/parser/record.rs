@@ -10,7 +10,7 @@ use crate::domain::DomainName;
 
 /// A parsed registration record.
 ///
-/// The PHP and Python siblings hand back the server's text and leave the caller to
+/// Most WHOIS libraries hand back the server's text and leave the caller to
 /// find the expiry date in it. That works until it does not: every registry lays
 /// its record out differently, and code that greps for `Expiry Date:` breaks the
 /// first time it meets a registry that writes `paid-till`.

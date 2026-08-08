@@ -302,7 +302,7 @@ mod tests {
 
     #[test]
     fn bundled_data_covers_suffixes_the_upstream_list_lacks() {
-        // `.tr` moved to TRABIS in 2022 and the upstream PHP list never followed; a
+        // `.tr` moved to TRABIS in 2022 and upstream lists never followed; a
         // live survey found it answering perfectly well at the host IANA publishes.
         let registry = JsonRegistry::bundled();
         let tr = registry.get(&Tld::parse("tr").unwrap()).unwrap();
@@ -316,7 +316,7 @@ mod tests {
         let registry = JsonRegistry::bundled();
         let com = registry.get(&Tld::parse("com").unwrap()).unwrap();
 
-        // The upstream PHP list still says `whois.crsnic.net`, which is an alias that
+        // Upstream lists still say `whois.crsnic.net`, which is an alias that
         // works right up until the day Verisign retires it.
         assert_eq!(com.endpoints()[0].address(), "whois.verisign-grs.com");
     }

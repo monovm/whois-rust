@@ -177,9 +177,8 @@ impl fmt::Display for Verdict {
 
 /// What every rule thought, whether or not it was consulted.
 ///
-/// The replacement for the PHP sibling's `getAvailabilityDetails`, and the tool to
-/// reach for when a lookup returns something surprising: it shows which rule fired
-/// and, just as usefully, which rules nearly did.
+/// The tool to reach for when a lookup returns something surprising: it shows
+/// which rule fired and, just as usefully, which rules nearly did.
 #[derive(Debug, Clone)]
 pub struct DetectionReport {
     /// Every rule's judgement, in the order the engine holds them.

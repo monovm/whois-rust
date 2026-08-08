@@ -61,7 +61,7 @@ impl Lookup {
     }
 
     /// The raw text of every response, concatenated with a separator naming each
-    /// server. The closest equivalent of the PHP sibling's `getWhoisMessage`.
+    /// server.
     pub fn raw_text(&self) -> String {
         if self.responses.len() == 1 {
             return self.responses[0].text().to_string();

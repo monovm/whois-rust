@@ -1,7 +1,7 @@
 //! [`Checker`]: availability for many names, and for bare names with no suffix.
 //!
-//! The counterpart of the PHP sibling's `Checker`, including its most useful
-//! behaviour: given `monovm` with no suffix, check it under a list of popular TLDs.
+//! Given `monovm` with no suffix, check it under a list of popular TLDs — the
+//! "is this brand free?" search.
 
 use std::fmt;
 
@@ -367,8 +367,8 @@ mod tests {
 
     #[test]
     fn a_custom_suffix_list_is_used_instead() {
-        let popular = parse_tlds([".IR", "co.uk"]).unwrap();
-        assert_eq!(expand("monovm", &popular), ["monovm.ir", "monovm.co.uk"]);
+        let popular = parse_tlds([".IO", "co.uk"]).unwrap();
+        assert_eq!(expand("monovm", &popular), ["monovm.io", "monovm.co.uk"]);
     }
 
     #[test]
@@ -512,12 +512,12 @@ mod tests {
         fn a_custom_suffix_list_is_honoured() {
             let transport = MockTransport::answering("No match for \"X\"");
             let report = checker(transport)
-                .with_popular_tlds([".ir", "com"])
+                .with_popular_tlds([".io", "com"])
                 .unwrap()
                 .check(["monovm"]);
 
             assert_eq!(report.len(), 2);
-            assert!(report.get("monovm.ir").is_some());
+            assert!(report.get("monovm.io").is_some());
         }
 
         #[test]

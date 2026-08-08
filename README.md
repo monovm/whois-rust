@@ -6,9 +6,8 @@
 
 Domain WHOIS and RDAP lookups for Rust, with availability detection you can audit.
 
-A ground-up Rust design descended from [`monovm/whois-php`][php], sharing its
-registry data and going considerably further: RDAP, structured record parsing,
-referral chasing, rate limiting, caching, and verdicts that explain themselves.
+A ground-up Rust design: RDAP, structured record parsing, referral chasing,
+rate limiting, caching, and verdicts that explain themselves.
 
 ```rust
 use monovm_whois::WhoisClient;
@@ -101,7 +100,7 @@ free?" search:
 use monovm_whois::{Checker, WhoisClient};
 
 let checker = Checker::new(WhoisClient::new()?)
-    .with_popular_tlds(["com", "net", "ir", "co.uk"])?;
+    .with_popular_tlds(["com", "net", "io", "co.uk"])?;
 
 let report = checker.check(["monovm", "example.com"]);
 
@@ -244,7 +243,7 @@ with a bundled implementation, so any of them can be replaced without forking:
 
 ```sh
 monovm-whois example.com                  # availability
-monovm-whois monovm --tlds com,net,ir     # a bare name across several suffixes
+monovm-whois monovm --tlds com,net,io     # a bare name across several suffixes
 monovm-whois example.com --record         # the parsed registration
 monovm-whois example.com --raw            # the server's own text
 monovm-whois example.com --explain        # why the verdict is what it is
@@ -261,9 +260,9 @@ Two bundled sources, layered:
 
 - **`data/registries.json`** — 289 curated registry definitions covering 873
   suffixes: WHOIS hosts, the exact wording each server uses for an unregistered
-  name, and per-registry quirks. Regenerate from the upstream PHP list with
+  name, and per-registry quirks. Regenerate from an upstream definition list with
   `python data/build_registries.py path/to/dist.whois.json`; that script also applies
-  this crate's corrections to hosts upstream has left behind and adds registries it
+  this crate's corrections to hosts such a list has left behind and adds registries it
   never covered, so a regeneration does not lose them.
 - **`data/rdap-bootstrap.json`** — a snapshot of [IANA's RDAP bootstrap
   registry][iana], covering about 1200 suffixes.
@@ -305,14 +304,8 @@ them wrong; the wordings it found that no table had — AFNIC's `%% NOT FOUND`, 
 bare `Available`, JPRS's bracketed field keys — are in the CHANGELOG and pinned by
 fixtures.
 
-## Related
-
-- [`monovm/whois-php`][php] — the PHP original
-- [`monovm/whois-python`](https://github.com/monovm/whois-python) — the Python port
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
-[php]: https://github.com/monovm/whois-php
 [iana]: https://data.iana.org/rdap/dns.json

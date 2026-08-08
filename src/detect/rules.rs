@@ -25,10 +25,10 @@ use crate::error::Refusal;
 
 /// Minimum number of distinct registration fields that make a response a record.
 ///
-/// Two rather than the PHP original's three: a thin `.com` answer for a domain
-/// whose registrar has gone quiet can be as short as `Domain Name:` plus
-/// `Registrar:`, and the fields are now anchored to line starts, so a false
-/// positive from prose is no longer the risk it was.
+/// Two rather than three: a thin `.com` answer for a domain whose registrar has
+/// gone quiet can be as short as `Domain Name:` plus `Registrar:`, and the
+/// fields are anchored to line starts, so a false positive from prose is not
+/// the risk it would otherwise be.
 const MIN_REGISTRATION_FIELDS: usize = 2;
 
 /// Longest response that can still be called "no record at all".
@@ -72,9 +72,9 @@ impl AvailabilityRule for WrongServerRule {
 
 /// Rejects answers where the server declined the query.
 ///
-/// Rate limiting, a blocked client, a retired port 43 service. The PHP original
-/// classifies every one of these as availability, which means a rate-limited
-/// registry reports its entire zone as free to register.
+/// Rate limiting, a blocked client, a retired port 43 service. Classifying any
+/// of these as availability would mean a rate-limited registry reports its
+/// entire zone as free to register.
 #[derive(Debug, Default, Clone, Copy)]
 pub struct RefusalRule;
 

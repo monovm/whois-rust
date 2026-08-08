@@ -117,9 +117,9 @@ impl<'a> Evidence<'a> {
     /// Comment lines with their prefix stripped, trimmed and lower-cased.
     ///
     /// Filtering comments out of [`significant_lines`](Evidence::significant_lines) is
-    /// what stops IRNIC's `% Available on web at http://whois.nic.ir/` being read as
-    /// availability. But AFNIC answers `%% NOT FOUND`, IRNIC answers
-    /// `%ERROR:101: no entries found` and NIC.AT answers `% nothing found` — three
+    /// what stops a banner line such as `% Available on web at …` being read as
+    /// availability. But AFNIC answers `%% NOT FOUND`, NIC.AT answers
+    /// `% nothing found` and others answer `%ERROR:101: no entries found` —
     /// registries that put the verdict itself in a comment.
     ///
     /// So these are kept separately, to be matched only against the small anchored

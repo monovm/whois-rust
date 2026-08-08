@@ -233,10 +233,10 @@ macro_rules! concat_field {
 
 /// Field keys whose presence, at the start of a line, means a record exists.
 ///
-/// Anchored with `(?m)^` on purpose. The PHP original counts these as plain
-/// substrings, which finds "Registrar" inside a paragraph of Nominet's terms of
-/// service and concludes a free domain is taken. A key at the start of its own
-/// line is a field; the same word inside a sentence is prose.
+/// Anchored with `(?m)^` on purpose. Counting these as plain substrings finds
+/// "Registrar" inside a paragraph of Nominet's terms of service and concludes a
+/// free domain is taken. A key at the start of its own line is a field; the
+/// same word inside a sentence is prose.
 ///
 /// The value is deliberately *not* required to be on the same line: Nominet
 /// writes `Domain name:` and puts the value on the next one, and demanding a
@@ -323,7 +323,7 @@ static REGISTERED_STATUS_SOURCES: &[&str] = &[
         r"\s*(?:registered|active)"
     ),
     // DENIC answers this for a name that cannot be registered as spelled. It is
-    // emphatically not availability, and the PHP original reads it as such.
+    // emphatically not availability, however easy it is to misread that way.
     concat!(r"status", r"[\s._\-]*:", r"\s*invalid"),
     r"client(?:transfer|update|delete|hold|renew)prohibited",
     r"server(?:transfer|update|delete|hold|renew)prohibited",
@@ -420,10 +420,10 @@ pub fn premium() -> &'static PatternSet {
 
 /// Ways registries say "there is no such domain".
 ///
-/// Two patterns from the PHP original are deliberately absent. A bare `free`
-/// matches "free of charge" in half the world's disclaimers, so availability now
-/// requires `status: free` or `is free`. And a bare `404` matches any record with
-/// a street address on it; the RDAP error code is handled from the JSON instead.
+/// Two tempting patterns are deliberately absent. A bare `free` matches "free of
+/// charge" in half the world's disclaimers, so availability requires
+/// `status: free` or `is free`. And a bare `404` matches any record with a
+/// street address on it; the RDAP error code is handled from the JSON instead.
 static NOT_FOUND_SOURCES: &[&str] = &[
     r"no\s+match\s+for",
     r"no\s+match!*\s*$",
@@ -486,13 +486,14 @@ pub fn not_found() -> &'static PatternSet {
 ///
 /// A tiny, anchored table, matched only against
 /// [`Evidence::comment_lines`](crate::detect::Evidence::comment_lines) after the
-/// prefix has been stripped. Three registries answer this way — AFNIC with
-/// `%% NOT FOUND`, IRNIC with `%ERROR:101: no entries found`, NIC.AT with
-/// `% nothing found` — and their answers are invisible to every other rule, because
-/// comment lines are filtered out to stop banner text being read as data.
+/// prefix has been stripped. Several registries answer this way — AFNIC with
+/// `%% NOT FOUND`, NIC.AT with `% nothing found`, others with
+/// `%ERROR:101: no entries found` — and their answers are invisible to every other
+/// rule, because comment lines are filtered out to stop banner text being read as
+/// data.
 ///
-/// Anchoring is what keeps that safe. IRNIC's banner also contains
-/// `% Available on web at http://whois.nic.ir/`; nothing here can match it.
+/// Anchoring is what keeps that safe. A registry's banner can advertise
+/// `% Available on web at …` on every response it sends; nothing here can match it.
 static COMMENT_ANSWER_SOURCES: &[&str] = &[
     r"^not\s+found\b",
     r"^no\s+entries\s+found\b",
@@ -831,9 +832,11 @@ g. [organization]               example organisation
         assert!(table.matches("error: 101: no entries found"));
         assert!(table.matches("nothing found"));
 
-        // IRNIC's banner, which sits in a comment on every response it ever sends.
-        assert!(!table.matches("available on web at http://whois.nic.ir/"));
-        assert!(!table.matches("find the terms and conditions of use on http://www.nic.ir/"));
+        // A banner that sits in a comment on every response some registries send.
+        assert!(!table.matches("available on web at http://whois.example-registry.example/"));
+        assert!(!table.matches(
+            "find the terms and conditions of use on http://www.example-registry.example/"
+        ));
         // Anchoring means a mention mid-sentence cannot match.
         assert!(!table.matches("if the domain is not found, this server says so"));
     }

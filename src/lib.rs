@@ -50,13 +50,10 @@
 //! over a proxy, a Redis cache, an extra detection rule for a registry that words
 //! things unusually — without forking the crate.
 //!
-//! # Beyond the PHP original
-//!
-//! This began as a port of [`monovm/whois-php`](https://github.com/monovm/whois-php)
-//! and grew past it:
+//! # What you get
 //!
 //! - **Coverage.** 872 curated suffixes plus IANA's RDAP bootstrap registry, for
-//!   over 1600 in total against the original's 872.
+//!   over 1600 in total.
 //! - **RDAP.** A full RFC 9083 client and typed model, used as a fallback when port
 //!   43 refuses and preferred when [`Preference::Rdap`] is set. RDAP's 404 makes availability a fact rather than an inference.
 //! - **Structured records.** [`WhoisRecord`] with typed dates,
