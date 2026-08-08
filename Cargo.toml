@@ -1,0 +1,94 @@
+[package]
+name = "monovm-whois"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Domain WHOIS and RDAP lookups with availability detection, structured record parsing, referral chasing, caching and rate limiting."
+documentation = "https://docs.rs/monovm-whois"
+repository = "https://github.com/monovm/whois-rs"
+homepage = "https://github.com/monovm/whois-rs"
+license = "MIT"
+readme = "README.md"
+keywords = ["whois", "rdap", "domain", "dns", "availability"]
+categories = ["network-programming", "parser-implementations", "command-line-utilities"]
+exclude = ["/.github", "/tests/fixtures/**"]
+
+[lib]
+name = "monovm_whois"
+path = "src/lib.rs"
+
+[[bin]]
+name = "monovm-whois"
+path = "src/bin/cli.rs"
+required-features = ["cli"]
+
+[features]
+default = ["blocking", "rdap", "parser"]
+
+# Synchronous transports built on `std::net`.
+blocking = []
+# Asynchronous transports built on Tokio.
+async = ["dep:tokio"]
+# RDAP (RFC 7482/9082/9083) over HTTPS, plus the typed response model.
+# `serde` is unconditional — the registry data files are JSON — so only the HTTP
+# client is pulled in here.
+rdap = ["dep:reqwest"]
+# Structured parsing of WHOIS records into `WhoisRecord`.
+parser = ["dep:chrono"]
+# Bootstrap RDAP endpoints from the IANA registry at runtime.
+iana-bootstrap = ["rdap"]
+# `monovm-whois` command line binary.
+cli = ["blocking", "rdap", "parser", "dep:clap"]
+# Expose the in-memory scripted transport used by this crate's own tests.
+mock = []
+
+[dependencies]
+idna = "1"
+regex = "1.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+chrono = { version = "0.4", default-features = false, features = [
+    "std",
+    "clock",
+    "serde",
+], optional = true }
+clap = { version = "4", features = ["derive"], optional = true }
+tokio = { version = "1", features = [
+    "net",
+    "io-util",
+    "time",
+    "rt",
+    "sync",
+    "macros",
+], optional = true }
+
+[dependencies.reqwest]
+version = "0.12"
+optional = true
+default-features = false
+features = ["default-tls", "blocking", "gzip"]
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
+
+[[example]]
+name = "lookup"
+required-features = ["blocking"]
+
+[[example]]
+name = "bulk_async"
+required-features = ["async", "rdap"]
+
+[[example]]
+name = "custom_transport"
+required-features = ["blocking"]
+
+[[example]]
+name = "detection_report"
+required-features = ["blocking"]

@@ -1,0 +1,139 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+env:
+  CARGO_TERM_COLOR: always
+  RUSTFLAGS: -D warnings
+
+jobs:
+  test:
+    name: test (${{ matrix.os }}, ${{ matrix.rust }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        rust: [stable]
+        include:
+          # The version declared in Cargo.toml's rust-version.
+          - os: ubuntu-latest
+            rust: "1.74"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: ${{ matrix.rust }}
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Build
+        run: cargo build --all-features
+
+      # The offline suite. Network tests are #[ignore] and are not run here: a build
+      # that goes red because a registry is having a bad afternoon trains people to
+      # ignore red builds.
+      - name: Test (default features)
+        run: cargo test
+
+      - name: Test (all features)
+        run: cargo test --all-features
+
+  features:
+    name: feature combinations
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+
+      # Each layer is meant to be independently switchable, so each combination has to
+      # actually compile. This is where a stray `use` behind the wrong cfg shows up.
+      - name: No default features
+        run: cargo check --no-default-features
+
+      - name: Async only
+        run: cargo check --no-default-features --features async
+
+      - name: Blocking only, no RDAP, no parser
+        run: cargo check --no-default-features --features blocking
+
+      - name: Blocking + parser
+        run: cargo check --no-default-features --features blocking,parser
+
+      - name: Blocking + RDAP
+        run: cargo check --no-default-features --features blocking,rdap
+
+      - name: Async + RDAP + parser
+        run: cargo check --no-default-features --features async,rdap,parser
+
+      - name: CLI
+        run: cargo check --features cli
+
+      - name: Mock
+        run: cargo check --features mock
+
+      - name: IANA bootstrap
+        run: cargo check --features iana-bootstrap
+
+  lint:
+    name: fmt and clippy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Formatting
+        run: cargo fmt --all --check
+
+      - name: Clippy
+        run: cargo clippy --all-features --all-targets -- -D warnings
+
+  docs:
+    name: docs
+    runs-on: ubuntu-latest
+    env:
+      RUSTDOCFLAGS: -D warnings
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@nightly
+      - uses: Swatinem/rust-cache@v2
+
+      # docs.rs builds with all features on nightly, so that is what gets checked.
+      - name: Build docs
+        run: cargo doc --all-features --no-deps
+
+      - name: Doc tests
+        run: cargo test --all-features --doc
+
+  data:
+    name: bundled registry data
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+
+      # The data files are compiled in with include_str!, so a malformed one is a
+      # broken build for every dependent. These tests parse both and assert coverage.
+      - name: Validate registry data
+        run: cargo test --all-features registry
+
+  publish-dry-run:
+    name: packaging
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+
+      # Catches an `exclude` that drops a file the build needs — the bundled JSON in
+      # particular, which is easy to exclude by accident along with the tests.
+      - name: Package
+        run: cargo publish --dry-run --all-features

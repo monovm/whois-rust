@@ -1,0 +1,3309 @@
+{
+  "schema": 1,
+  "registries": [
+    {
+      "tlds": [
+        "ac",
+        "co.ac"
+      ],
+      "whois": "whois.nic.ac",
+      "available": [
+        "Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "ac.in",
+        "co.in",
+        "org.in",
+        "ernet.in",
+        "gov.in",
+        "net.in",
+        "res.in",
+        "in"
+      ],
+      "whois": "whois.nixiregistry.in",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "ac.jp",
+        "co.jp",
+        "go.jp",
+        "or.jp",
+        "ne.jp"
+      ],
+      "whois": "whois.jprs.jp",
+      "available": [
+        "No match!!"
+      ]
+    },
+    {
+      "tlds": [
+        "ac.ke",
+        "co.ke",
+        "or.ke",
+        "ne.ke",
+        "mobi.ke",
+        "info.ke",
+        "go.ke",
+        "me.ke",
+        "sc.ke"
+      ],
+      "whois": "whois.kenic.or.ke",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "ac.kr",
+        "co.kr",
+        "go.kr",
+        "ne.kr",
+        "or.kr",
+        "re.kr"
+      ],
+      "whois": "whois.nic.or.kr",
+      "available": [
+        "domain was not found"
+      ]
+    },
+    {
+      "tlds": [
+        "ac.th",
+        "co.th",
+        "go.th",
+        "mi.th",
+        "net.th",
+        "or.th",
+        "in.th"
+      ],
+      "whois": "whois.thnic.net",
+      "available": [
+        "No match found"
+      ]
+    },
+    {
+      "tlds": [
+        "ac.uk"
+      ],
+      "whois": "whois.ja.net",
+      "available": [
+        "No such domain"
+      ]
+    },
+    {
+      "tlds": [
+        "ac.za",
+        "alt.za",
+        "edu.za",
+        "gov.za",
+        "mil.za",
+        "ngo.za",
+        "nom.za",
+        "school.za",
+        "tm.za"
+      ],
+      "whois": "whois.co.za",
+      "available": [
+        "No information available"
+      ]
+    },
+    {
+      "tlds": [
+        "accountant"
+      ],
+      "whois": "whois.nic.accountant",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "accountants"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "actor"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "ad"
+      ],
+      "whois": "whois.nic.ad",
+      "available": [
+        "no matching objects found"
+      ],
+      "note": "Was whois.ripe.net, an IP-number registry that answers '%ERROR:101: no entries found' for every domain, making all .ad domains look available."
+    },
+    {
+      "tlds": [
+        "adult"
+      ],
+      "whois": "whois.nic.adult",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "ae"
+      ],
+      "whois": "whois.aeda.net.ae",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "aero"
+      ],
+      "whois": "whois.aero",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "af"
+      ],
+      "whois": "whois.nic.af",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "africa.com"
+      ],
+      "whois": "srs-whois.dns.net.za",
+      "available": [
+        "No information was found matching that query."
+      ]
+    },
+    {
+      "tlds": [
+        "ag"
+      ],
+      "whois": "whois.nic.ag",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "airforce",
+        "futbol",
+        "social",
+        "pub",
+        "auction",
+        "consulting",
+        "dance",
+        "democrat",
+        "forsale",
+        "haus",
+        "immobilien",
+        "kaufen",
+        "reviews",
+        "rocks"
+      ],
+      "whois": "whois.donuts.co",
+      "available": [
+        "Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "am"
+      ],
+      "whois": "whois.amnic.net",
+      "available": [
+        "No match"
+      ]
+    },
+    {
+      "tlds": [
+        "ar",
+        "com.ar",
+        "org.ar",
+        "gob.ar",
+        "gov.ar",
+        "tur.ar",
+        "net.ar",
+        "mil.ar",
+        "musica.ar"
+      ],
+      "whois": "whois.nic.ar",
+      "available": [
+        "El dominio no se encuentra registrado en NIC Argentina"
+      ]
+    },
+    {
+      "tlds": [
+        "army"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "arpa"
+      ],
+      "whois": "whois.iana.org",
+      "available": [
+        "0 objects"
+      ]
+    },
+    {
+      "tlds": [
+        "art"
+      ],
+      "whois": "whois.nic.art",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "as"
+      ],
+      "whois": "whois.nic.as",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "asia"
+      ],
+      "whois": "whois.nic.asia",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "asso.mc",
+        "tm.mc"
+      ],
+      "whois": "whois.nic.mc",
+      "available_when_empty": true,
+      "note": "Was whois.ripe.net, which does not serve Monaco domains. NIC Monaco answers an unregistered name with its banner and no record, so there is no marker to match - see available_when_empty."
+    },
+    {
+      "tlds": [
+        "at",
+        "ac.at",
+        "co.at",
+        "gv.at",
+        "or.at"
+      ],
+      "whois": "whois.nic.at",
+      "available": [
+        "nothing found"
+      ]
+    },
+    {
+      "tlds": [
+        "attorney"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "au",
+        "asn.au",
+        "com.au",
+        "edu.au",
+        "org.au",
+        "net.au",
+        "id.au"
+      ],
+      "whois": "domaincheck.auda.org.au",
+      "available": [
+        "---Available"
+      ]
+    },
+    {
+      "tlds": [
+        "ax"
+      ],
+      "whois": "whois.ax",
+      "available": [
+        "Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "band"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "bar"
+      ],
+      "whois": "whois.nic.bar",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "bbs.tr",
+        "com.tr",
+        "edu.tr",
+        "gov.tr",
+        "k12.tr",
+        "tsk.tr",
+        "net.tr",
+        "org.tr",
+        "biz.tr",
+        "name.tr",
+        "tel.tr",
+        "bel.tr",
+        "gen.tr",
+        "info.tr",
+        "web.tr"
+      ],
+      "whois": "whois.trabis.gov.tr",
+      "available": [
+        "No match found"
+      ]
+    },
+    {
+      "tlds": [
+        "be",
+        "ac.be"
+      ],
+      "whois": "whois.dns.be",
+      "available": [
+        "Status:\tAVAILABLE"
+      ]
+    },
+    {
+      "tlds": [
+        "berlin"
+      ],
+      "whois": "whois.nic.berlin",
+      "available": [
+        "object does not exist"
+      ]
+    },
+    {
+      "tlds": [
+        "best"
+      ],
+      "whois": "whois.nic.best",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "bid"
+      ],
+      "whois": "whois.nic.bid",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "biz"
+      ],
+      "whois": "whois.biz",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "blog"
+      ],
+      "whois": "whois.nic.blog",
+      "available": [
+        "Not found:"
+      ]
+    },
+    {
+      "tlds": [
+        "br",
+        "adm.br",
+        "adv.br",
+        "am.br",
+        "arq.br",
+        "art.br",
+        "bio.br",
+        "cng.br",
+        "cnt.br",
+        "com.br",
+        "ecn.br",
+        "eng.br",
+        "esp.br",
+        "etc.br",
+        "eti.br",
+        "fm.br",
+        "fot.br",
+        "fst.br",
+        "g12.br",
+        "gov.br",
+        "ind.br",
+        "inf.br",
+        "jor.br",
+        "lel.br",
+        "med.br",
+        "mil.br",
+        "net.br",
+        "nom.br",
+        "ntr.br",
+        "odo.br",
+        "org.br",
+        "ppg.br",
+        "pro.br",
+        "psc.br",
+        "psi.br",
+        "rec.br",
+        "slg.br",
+        "tmp.br",
+        "tur.br",
+        "tv.br",
+        "vet.br",
+        "zlg.br"
+      ],
+      "whois": "whois.nic.br",
+      "available": [
+        "No match for"
+      ]
+    },
+    {
+      "tlds": [
+        "br.com",
+        "cn.com",
+        "eu.com",
+        "no.com",
+        "qc.com",
+        "sa.com",
+        "se.com",
+        "se.net",
+        "us.com",
+        "uy.com",
+        "za.com",
+        "uk.com",
+        "uk.net",
+        "gb.com",
+        "gb.net"
+      ],
+      "whois": "whois.centralnic.com",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "build"
+      ],
+      "whois": "whois.nic.build",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "buzz"
+      ],
+      "whois": "whois.nic.buzz",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "by"
+      ],
+      "whois": "whois.cctld.by",
+      "available": [
+        "Object does not exist"
+      ]
+    },
+    {
+      "tlds": [
+        "bz"
+      ],
+      "whois": "whois.afilias-grs.info.",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "ca"
+      ],
+      "whois": "whois.cira.ca",
+      "available": [
+        "Not found"
+      ]
+    },
+    {
+      "tlds": [
+        "cam"
+      ],
+      "whois": "whois.nic.cam",
+      "available": [
+        "The queried object does not exist"
+      ]
+    },
+    {
+      "tlds": [
+        "capetown"
+      ],
+      "whois": "whois.nic.capetown",
+      "available": [
+        "Available"
+      ]
+    },
+    {
+      "tlds": [
+        "cat"
+      ],
+      "whois": "whois.nic.cat",
+      "available": [
+        "no matching objects found"
+      ]
+    },
+    {
+      "tlds": [
+        "cc"
+      ],
+      "whois": "whois.nic.cc",
+      "available": [
+        "No match"
+      ],
+      "thin": true
+    },
+    {
+      "tlds": [
+        "cd"
+      ],
+      "whois": "whois.nic.cd",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "ceo"
+      ],
+      "whois": "whois.nic.ceo",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "ch"
+      ],
+      "whois": "whois.nic.ch:4343",
+      "available": [
+        "---1:"
+      ]
+    },
+    {
+      "tlds": [
+        "cl"
+      ],
+      "whois": "whois.nic.cl",
+      "available": [
+        "no entries found."
+      ]
+    },
+    {
+      "tlds": [
+        "cloud"
+      ],
+      "whois": "whois.nic.cloud",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "club"
+      ],
+      "whois": "whois.nic.club",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "cm"
+      ],
+      "whois": "whois.netcom.cm",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "cn",
+        "ac.cn",
+        "com.cn",
+        "edu.cn",
+        "gov.cn",
+        "net.cn",
+        "org.cn",
+        "bj.cn",
+        "sh.cn",
+        "tj.cn",
+        "cq.cn",
+        "he.cn",
+        "nm.cn",
+        "ln.cn",
+        "jl.cn",
+        "hl.cn",
+        "js.cn",
+        "zj.cn",
+        "ah.cn",
+        "hb.cn",
+        "hn.cn",
+        "gd.cn",
+        "gx.cn",
+        "hi.cn",
+        "sc.cn",
+        "gz.cn",
+        "yn.cn",
+        "xz.cn",
+        "sn.cn",
+        "gs.cn",
+        "qh.cn",
+        "nx.cn",
+        "xj.cn",
+        "tw.cn",
+        "hk.cn",
+        "mo.cn"
+      ],
+      "whois": "whois.cnnic.net.cn",
+      "available": [
+        "No matching record"
+      ]
+    },
+    {
+      "tlds": [
+        "co",
+        "net.co",
+        "com.co",
+        "nom.co"
+      ],
+      "whois": "whois.registry.co",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "co.il",
+        "org.il",
+        "net.il",
+        "ac.il",
+        "k12.il",
+        "gov.il",
+        "muni.il"
+      ],
+      "whois": "whois.isoc.org.il",
+      "available": [
+        "No data was found"
+      ]
+    },
+    {
+      "tlds": [
+        "co.nz",
+        "org.nz",
+        "net.nz",
+        "maori.nz",
+        "iwi.nz",
+        "ac.nz",
+        "kiwi.nz",
+        "geek.nz",
+        "gen.nz",
+        "school.nz",
+        "nz"
+      ],
+      "whois": "whois.irs.net.nz",
+      "available": [
+        "Not found"
+      ]
+    },
+    {
+      "tlds": [
+        "co.tz",
+        "or.tz",
+        "go.tz",
+        "ne.tz",
+        "me.tz",
+        "tv.tz",
+        "ac.tz",
+        "sc.tz"
+      ],
+      "whois": "whois.tznic.or.tz",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "co.za"
+      ],
+      "whois": "whois.registry.net.za",
+      "available": [
+        "Available"
+      ]
+    },
+    {
+      "tlds": [
+        "co.zw"
+      ],
+      "rdap": [
+        "http://zispa.org.zw/cgi-bin/domain_lookup.pl?s="
+      ],
+      "available": [
+        "is available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "college"
+      ],
+      "whois": "whois.nic.college",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "com",
+        "net"
+      ],
+      "whois": "whois.verisign-grs.com",
+      "available": [
+        "No match for"
+      ],
+      "thin": true
+    },
+    {
+      "tlds": [
+        "com.de"
+      ],
+      "whois": "whois.centralnic.com",
+      "available": [
+        "Status: free"
+      ]
+    },
+    {
+      "tlds": [
+        "com.ec",
+        "org.ec",
+        "net.ec",
+        "mil.ec",
+        "fin.ec",
+        "med.ec",
+        "gob.ec",
+        "ec"
+      ],
+      "rdap": [
+        "https://rdap.registry.ec/domain/"
+      ],
+      "available": [
+        "\"errorCode\""
+      ],
+      "note": "Updated to use RDAP server instead of traditional whois RDAP error bodies always carry an errorCode member (RFC 9083); a bare 404 also matched object ids and phone numbers in a registered record."
+    },
+    {
+      "tlds": [
+        "com.mm",
+        "org.mm",
+        "net.mm",
+        "edu.mm",
+        "gov.mm"
+      ],
+      "whois": "whois.registry.gov.mm",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "com.ph",
+        "net.ph",
+        "ph",
+        "org.ph"
+      ],
+      "rdap": [
+        "https://whois.dot.ph/?search="
+      ],
+      "available": [
+        "Domain is available"
+      ]
+    },
+    {
+      "tlds": [
+        "com.ru",
+        "net.ru",
+        "org.ru",
+        "pp.ru"
+      ],
+      "whois": "whois.nic.ru",
+      "available": [
+        "No entries found"
+      ],
+      "note": "Private second-level zones are absent from whois.ripn.net, which answers 'No entries found' for all of them; whois.nic.ru has the records."
+    },
+    {
+      "tlds": [
+        "com.sg",
+        "org.sg",
+        "net.sg",
+        "gov.sg",
+        "sg",
+        "edu.sg"
+      ],
+      "whois": "whois.sgnic.sg",
+      "available": [
+        "---Not found"
+      ]
+    },
+    {
+      "tlds": [
+        "com.tw",
+        "org.tw",
+        "net.tw"
+      ],
+      "whois": "whois.twnic.net.tw",
+      "available": [
+        "No Found"
+      ],
+      "note": "Was whois.twnic.net, which now answers from whois.apnic.net (IP numbers) and reports every .tw domain as available."
+    },
+    {
+      "tlds": [
+        "com.ua",
+        "dn.ua",
+        "kh.ua",
+        "lg.ua",
+        "net.ua",
+        "org.ua",
+        "kiev.ua"
+      ],
+      "whois": "whois.net.ua",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "com.ve",
+        "net.ve",
+        "org.ve",
+        "web.ve",
+        "info.ve",
+        "co.ve"
+      ],
+      "whois": "whois.nic.ve",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "coop"
+      ],
+      "whois": "whois.nic.coop",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "courses"
+      ],
+      "whois": "whois.nic.courses",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "cricket"
+      ],
+      "whois": "whois.nic.cricket",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "cx"
+      ],
+      "whois": "whois.nic.cx",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "cymru"
+      ],
+      "rdap": [
+        "https://rdap.nominet.uk/cymru/domain/"
+      ],
+      "available": [
+        "not found"
+      ]
+    },
+    {
+      "tlds": [
+        "cz"
+      ],
+      "whois": "whois.nic.cz",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "date"
+      ],
+      "whois": "whois.nic.date",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "de"
+      ],
+      "whois": "whois.denic.de",
+      "available": [
+        "Status: free"
+      ],
+      "idn": "unicode"
+    },
+    {
+      "tlds": [
+        "degree"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "dentist"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "desi"
+      ],
+      "rdap": [
+        "https://rdap.nominet.uk/desi/domain/"
+      ],
+      "available": [
+        "not found"
+      ]
+    },
+    {
+      "tlds": [
+        "design"
+      ],
+      "whois": "whois.nic.design",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "dev"
+      ],
+      "rdap": [
+        "https://pubapi.registry.google/rdap/domain/"
+      ],
+      "available": [
+        "Not Found"
+      ]
+    },
+    {
+      "tlds": [
+        "dk"
+      ],
+      "whois": "whois.dk-hostmaster.dk",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "doctor"
+      ],
+      "whois": "whois.nic.doctor",
+      "available": [
+        "Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "download"
+      ],
+      "whois": "whois.nic.download",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "durban"
+      ],
+      "whois": "whois.nic.durban",
+      "available": [
+        "Available"
+      ]
+    },
+    {
+      "tlds": [
+        "earth"
+      ],
+      "whois": "whois.nic.earth",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "eco"
+      ],
+      "whois": "whois.nic.eco",
+      "available": [
+        "Not found"
+      ]
+    },
+    {
+      "tlds": [
+        "edu",
+        "mil"
+      ],
+      "whois": "whois.internic.net",
+      "available": [
+        "No match for"
+      ]
+    },
+    {
+      "tlds": [
+        "ee"
+      ],
+      "whois": "whois.tld.ee",
+      "available": [
+        "Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "engineer"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "equipment",
+        "gallery",
+        "graphics",
+        "lighting",
+        "photography",
+        "directory",
+        "technology",
+        "today",
+        "bike",
+        "clothing",
+        "guru",
+        "plumbing",
+        "singles",
+        "camera",
+        "estate",
+        "construction",
+        "contractors",
+        "kitchen",
+        "land",
+        "enterprises",
+        "holdings",
+        "ventures",
+        "diamonds",
+        "voyage",
+        "photos",
+        "shoes",
+        "careers",
+        "recipes",
+        "academy",
+        "agency",
+        "associates",
+        "bargains",
+        "boutique",
+        "builders",
+        "cab",
+        "camp",
+        "center",
+        "cheap",
+        "codes",
+        "coffee",
+        "company",
+        "computer",
+        "cool",
+        "education",
+        "email",
+        "expert",
+        "exposed",
+        "farm",
+        "flights",
+        "florist",
+        "glass",
+        "holiday",
+        "house",
+        "institute",
+        "international",
+        "limo",
+        "maison",
+        "management",
+        "marketing",
+        "repair",
+        "solar",
+        "solutions",
+        "supplies",
+        "supply",
+        "support",
+        "systems",
+        "tips",
+        "training",
+        "viajes",
+        "zone",
+        "world",
+        "apartments",
+        "bingo",
+        "business",
+        "cafe",
+        "capital",
+        "cards",
+        "care",
+        "cash",
+        "casino",
+        "catering",
+        "chat",
+        "church",
+        "city",
+        "claims",
+        "cleaning",
+        "clinic",
+        "coach",
+        "community",
+        "condos",
+        "coupons",
+        "credit",
+        "creditcard",
+        "cruises",
+        "dating",
+        "deals",
+        "delivery",
+        "dental",
+        "digital",
+        "direct",
+        "discount",
+        "dog",
+        "domains",
+        "energy",
+        "engineering",
+        "events",
+        "exchange",
+        "express",
+        "fail",
+        "finance",
+        "financial",
+        "fish",
+        "fitness",
+        "football",
+        "fund",
+        "furniture",
+        "fyi",
+        "gifts",
+        "gold",
+        "golf",
+        "gratis",
+        "gripe",
+        "guide",
+        "healthcare",
+        "hockey",
+        "immo",
+        "industries",
+        "insure",
+        "investments",
+        "jewelry",
+        "lease",
+        "legal",
+        "life",
+        "limited",
+        "loans",
+        "mba",
+        "media",
+        "memorial",
+        "money",
+        "movie",
+        "network",
+        "partners",
+        "parts",
+        "pictures",
+        "pizza",
+        "place",
+        "plus",
+        "productions",
+        "properties",
+        "reisen",
+        "rentals",
+        "report",
+        "restaurant",
+        "run",
+        "sarl",
+        "school",
+        "schule",
+        "services",
+        "show",
+        "soccer",
+        "style",
+        "surgery",
+        "tax",
+        "taxi",
+        "team",
+        "tennis",
+        "theater",
+        "tienda",
+        "tires",
+        "tools",
+        "tours",
+        "town",
+        "toys",
+        "university",
+        "vacations",
+        "villas",
+        "vision",
+        "watch",
+        "works",
+        "wtf",
+        "irish"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "es",
+        "com.es",
+        "nom.es",
+        "gob.es",
+        "edu.es"
+      ],
+      "whois": "whois.nic.es",
+      "available": [
+        "not found"
+      ],
+      "note": "Red.es retired its public port 43 service; the IANA-registered server refuses connections, so lookups report an error. Previously pointed at whois.crsnic.net, which answers 'No match for' to every .es query and made every registered .es domain look available."
+    },
+    {
+      "tlds": [
+        "eu"
+      ],
+      "whois": "whois.eu",
+      "available": [
+        "Status: AVAILABLE"
+      ]
+    },
+    {
+      "tlds": [
+        "eus"
+      ],
+      "whois": "whois.nic.eus",
+      "available": [
+        "no matching objects found"
+      ]
+    },
+    {
+      "tlds": [
+        "faith"
+      ],
+      "whois": "whois.nic.faith",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "family"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "fans"
+      ],
+      "whois": "whois.nic.fans",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "feedback"
+      ],
+      "whois": "whois.nic.feedback",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "fi"
+      ],
+      "whois": "whois.ficora.fi",
+      "available": [
+        "Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "film"
+      ],
+      "whois": "whois.nic.film",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "fm"
+      ],
+      "whois": "whois.nic.fm",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "fo"
+      ],
+      "whois": "whois.nic.fo",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "foundation"
+      ],
+      "whois": "whois.nic.foundation",
+      "available": [
+        "Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "fr",
+        "tm.fr",
+        "com.fr",
+        "asso.fr",
+        "presse.fr"
+      ],
+      "whois": "whois.nic.fr",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "fun"
+      ],
+      "whois": "whois.nic.fun",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "gal"
+      ],
+      "whois": "whois.nic.gal",
+      "available": [
+        "no matching objects found"
+      ]
+    },
+    {
+      "tlds": [
+        "game"
+      ],
+      "whois": "whois.uniregistry.net",
+      "available": [
+        "is available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "games"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "gd"
+      ],
+      "whois": "whois.nic.gd",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "gdn"
+      ],
+      "rdap": [
+        "https://rdap.nic.gdn/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "gf"
+      ],
+      "whois": "whois.mediaserv.net",
+      "available": [
+        "NO OBJECT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "gift",
+        "guitars",
+        "link",
+        "pics",
+        "sexy",
+        "audio",
+        "blackfriday",
+        "christmas",
+        "click",
+        "diet",
+        "flowers",
+        "help",
+        "hosting",
+        "juegos",
+        "lol",
+        "photo",
+        "property",
+        "tattoo"
+      ],
+      "whois": "whois.uniregistry.net",
+      "available": [
+        "is available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "gives"
+      ],
+      "whois": "whois.nic.gives",
+      "available": [
+        "Domain not found."
+      ]
+    },
+    {
+      "tlds": [
+        "global"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "gov"
+      ],
+      "whois": "whois.nic.gov",
+      "available": [
+        "No match for"
+      ]
+    },
+    {
+      "tlds": [
+        "gr",
+        "com.gr",
+        "net.gr",
+        "org.gr",
+        "edu.gr",
+        "gov.gr"
+      ],
+      "rdap": [
+        "https://grwhois.ics.forth.gr:800/plainwhois/plainWhois?domainName="
+      ],
+      "available": [
+        "not exist"
+      ]
+    },
+    {
+      "tlds": [
+        "gs"
+      ],
+      "whois": "whois.nic.gs",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "health"
+      ],
+      "whois": "whois.nic.health",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "hiphop"
+      ],
+      "whois": "whois.nic.hiphop",
+      "available": [
+        "is available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "hk",
+        "com.hk",
+        "org.hk",
+        "net.hk",
+        "edu.hk"
+      ],
+      "whois": "whois.hkirc.hk",
+      "available": [
+        "The domain has not been registered"
+      ]
+    },
+    {
+      "tlds": [
+        "hospital"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "host"
+      ],
+      "whois": "whois.nic.host",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "how",
+        "soy"
+      ],
+      "rdap": [
+        "https://pubapi.registry.google/rdap/domain/"
+      ],
+      "available": [
+        "Not Found"
+      ]
+    },
+    {
+      "tlds": [
+        "hu"
+      ],
+      "whois": "whois.nic.hu",
+      "available": [
+        "No match"
+      ]
+    },
+    {
+      "tlds": [
+        "icu"
+      ],
+      "whois": "whois.nic.icu",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "id",
+        "co.id",
+        "desa.id",
+        "web.id",
+        "ac.id",
+        "or.id",
+        "sch.id",
+        "my.id",
+        "biz.id"
+      ],
+      "whois": "whois.id",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "ie"
+      ],
+      "whois": "whois.domainregistry.ie",
+      "available": [
+        "Not found"
+      ]
+    },
+    {
+      "tlds": [
+        "im"
+      ],
+      "whois": "whois.nic.im",
+      "available": [
+        "was not found"
+      ]
+    },
+    {
+      "tlds": [
+        "info",
+        "blue",
+        "kim",
+        "pink",
+        "black",
+        "green",
+        "lgbt",
+        "poker",
+        "red",
+        "vote",
+        "voto",
+        "archi",
+        "bio",
+        "ski",
+        "bet",
+        "promo",
+        "pet",
+        "lotto"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "ink"
+      ],
+      "whois": "whois.nic.ink",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "io"
+      ],
+      "whois": "whois.nic.io",
+      "available": [
+        "---Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "ir",
+        "co.ir",
+        "ac.ir",
+        "sch.ir",
+        "gov.ir",
+        "org.ir",
+        "edu.ir"
+      ],
+      "whois": "whois.nic.ir",
+      "available": [
+        "no entries found"
+      ],
+      "premium": [
+        "under certain conditions"
+      ]
+    },
+    {
+      "tlds": [
+        "is"
+      ],
+      "whois": "whois.isnic.is",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "istanbul"
+      ],
+      "whois": "whois.afilias-srs.net",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "it"
+      ],
+      "whois": "whois.nic.it",
+      "available": [
+        "AVAILABLE"
+      ]
+    },
+    {
+      "tlds": [
+        "it.com"
+      ],
+      "whois": "whois.it.com",
+      "available": [
+        "No match for"
+      ]
+    },
+    {
+      "tlds": [
+        "jetzt"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "joburg"
+      ],
+      "whois": "whois.nic.joburg",
+      "available": [
+        "Available"
+      ]
+    },
+    {
+      "tlds": [
+        "jp"
+      ],
+      "whois": "whois.jprs.jp",
+      "available": [
+        "No match!!"
+      ]
+    },
+    {
+      "tlds": [
+        "kz"
+      ],
+      "whois": "whois.nic.kz",
+      "available": [
+        "Nothing found"
+      ]
+    },
+    {
+      "tlds": [
+        "la"
+      ],
+      "whois": "whois.nic.la",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "lat"
+      ],
+      "whois": "whois.nic.lat",
+      "available": [
+        "The queried object does not exist"
+      ]
+    },
+    {
+      "tlds": [
+        "lawyer"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "li"
+      ],
+      "whois": "whois.nic.ch:4343",
+      "available": [
+        "---1:"
+      ],
+      "note": "SWITCH serves .li on the .ch endpoint. whois.nic.li refuses most clients. The marker matches the '1: This domain name can be registered.' reply."
+    },
+    {
+      "tlds": [
+        "live"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "loan"
+      ],
+      "whois": "whois.nic.loan",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "london"
+      ],
+      "whois": "whois.nic.london",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "love"
+      ],
+      "whois": "whois.nic.love",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "lt"
+      ],
+      "whois": "das.domreg.lt",
+      "available": [
+        "Status:\t\t\tavailable"
+      ]
+    },
+    {
+      "tlds": [
+        "ltd"
+      ],
+      "whois": "whois.donuts.co",
+      "available": [
+        "Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "ltda",
+        "rich",
+        "srl",
+        "vegas",
+        "onl"
+      ],
+      "whois": "whois.afilias-srs.net",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "lu"
+      ],
+      "whois": "whois.dns.lu",
+      "available": [
+        "No such domain"
+      ]
+    },
+    {
+      "tlds": [
+        "luxury"
+      ],
+      "whois": "whois.nic.luxury",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "lv"
+      ],
+      "whois": "whois.nic.lv",
+      "available": [
+        "Status: free"
+      ]
+    },
+    {
+      "tlds": [
+        "lviv.ua"
+      ],
+      "whois": "whois.lviv.ua",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "ma",
+        "net.ma",
+        "org.ma",
+        "co.ma",
+        "gov.ma",
+        "press.ma",
+        "ac.ma"
+      ],
+      "whois": "whois.registre.ma",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "market"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "md"
+      ],
+      "whois": "whois.nic.md",
+      "available": [
+        "No match for"
+      ]
+    },
+    {
+      "tlds": [
+        "me"
+      ],
+      "whois": "whois.nic.me",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "melbourne"
+      ],
+      "whois": "whois.nic.melbourne",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "men"
+      ],
+      "whois": "whois.nic.men",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "menu"
+      ],
+      "whois": "whois.nic.menu",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "mg",
+        "com.mg",
+        "org.mg",
+        "co.mg"
+      ],
+      "whois": "whois.nic.mg",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "miami"
+      ],
+      "whois": "whois.nic.miami",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "mil.id",
+        "go.id"
+      ],
+      "whois": "whois.id",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "mk",
+        "com.mk",
+        "org.mk",
+        "net.mk",
+        "inf.mk",
+        "edu.mk"
+      ],
+      "whois": "whois.marnet.mk",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "mn"
+      ],
+      "whois": "whois.afilias-grs.info",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "mobi"
+      ],
+      "whois": "whois.dotmobiregistry.net",
+      "available": [
+        "Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "moda"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "moe"
+      ],
+      "whois": "whois.nic.moe",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "mom"
+      ],
+      "whois": "whois.uniregistry.net",
+      "available": [
+        "is available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "mortgage"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "ms"
+      ],
+      "whois": "whois.nic.ms",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "mx",
+        "com.mx",
+        "org.mx",
+        "net.mx",
+        "edu.mx",
+        "gob.mx"
+      ],
+      "whois": "whois.mx",
+      "available": [
+        "No_Se_Encontro_El_Objeto/Object_Not_Found"
+      ]
+    },
+    {
+      "tlds": [
+        "my",
+        "com.my",
+        "net.my",
+        "org.my",
+        "edu.my",
+        "gov.my"
+      ],
+      "whois": "whois.mynic.my",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "name"
+      ],
+      "whois": "whois.nic.name",
+      "available": [
+        "No match"
+      ]
+    },
+    {
+      "tlds": [
+        "navy"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "net.za"
+      ],
+      "whois": "net-whois.registry.net.za",
+      "available": [
+        "Available"
+      ]
+    },
+    {
+      "tlds": [
+        "news"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "ninja"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "nl"
+      ],
+      "whois": "whois.domain-registry.nl",
+      "available": [
+        "is free"
+      ]
+    },
+    {
+      "tlds": [
+        "no",
+        "priv.no",
+        "idrett.no"
+      ],
+      "whois": "whois.norid.no",
+      "available": [
+        "No match"
+      ]
+    },
+    {
+      "tlds": [
+        "nu"
+      ],
+      "whois": "whois.iis.nu",
+      "available": [
+        "not found"
+      ]
+    },
+    {
+      "tlds": [
+        "nyc"
+      ],
+      "whois": "whois.nic.nyc",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "one"
+      ],
+      "whois": "whois.nic.one",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "online"
+      ],
+      "whois": "whois.nic.online",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ],
+      "note": "Was whois.centralnic.com, which reports registered .online domains as not found."
+    },
+    {
+      "tlds": [
+        "org",
+        "ngo",
+        "ong"
+      ],
+      "whois": "whois.publicinterestregistry.net",
+      "available": [
+        "Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "org.za"
+      ],
+      "whois": "org-whois.registry.net.za",
+      "available": [
+        "Available"
+      ]
+    },
+    {
+      "tlds": [
+        "osaka"
+      ],
+      "whois": "whois.nic.osaka",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "pa",
+        "com.pa",
+        "net.pa",
+        "org.pa"
+      ],
+      "rdap": [
+        "http://www.nic.pa/en/whois/dominio/"
+      ],
+      "available": [
+        "The domain doesn't exist"
+      ]
+    },
+    {
+      "tlds": [
+        "paris"
+      ],
+      "whois": "whois.nic.paris",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "party"
+      ],
+      "whois": "whois.nic.party",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "pe",
+        "com.pe"
+      ],
+      "whois": "kero.yachay.pe",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "pl",
+        "com.pl",
+        "net.pl",
+        "org.pl",
+        "aid.pl",
+        "agro.pl",
+        "atm.pl",
+        "auto.pl",
+        "biz.pl",
+        "edu.pl",
+        "gmina.pl",
+        "gsm.pl",
+        "info.pl",
+        "mail.pl",
+        "miasta.pl",
+        "media.pl",
+        "mil.pl",
+        "nom.pl",
+        "pc.pl",
+        "priv.pl",
+        "realestate.pl",
+        "rel.pl",
+        "shop.pl",
+        "sklep.pl",
+        "sos.pl",
+        "targi.pl",
+        "tm.pl",
+        "tourism.pl",
+        "turystyka.pl"
+      ],
+      "whois": "whois.dns.pl",
+      "available": [
+        "No information available"
+      ]
+    },
+    {
+      "tlds": [
+        "pm"
+      ],
+      "whois": "whois.nic.pm",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "porn"
+      ],
+      "whois": "whois.nic.porn",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "press"
+      ],
+      "whois": "whois.nic.press",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "protection"
+      ],
+      "whois": "whois.nic.protection",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "pt",
+        "com.pt",
+        "edu.pt"
+      ],
+      "whois": "whois.dns.pt",
+      "available": [
+        "No Match"
+      ]
+    },
+    {
+      "tlds": [
+        "pw"
+      ],
+      "whois": "whois.nic.pw",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "qa"
+      ],
+      "whois": "whois.registry.qa",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "quebec"
+      ],
+      "whois": "whois.nic.quebec",
+      "available": [
+        "no matching objects found"
+      ]
+    },
+    {
+      "tlds": [
+        "racing"
+      ],
+      "whois": "whois.nic.racing",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "re"
+      ],
+      "whois": "whois.nic.re",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "rehab"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "reise"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "rent"
+      ],
+      "whois": "whois.nic.rent",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "republican"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "rest"
+      ],
+      "whois": "whois.nic.rest",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "review"
+      ],
+      "whois": "whois.nic.review",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "rip"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "ro",
+        "com.ro",
+        "org.ro",
+        "store.ro",
+        "tm.ro",
+        "firm.ro",
+        "www.ro",
+        "arts.ro",
+        "rec.ro",
+        "info.ro",
+        "nom.ro",
+        "nt.ro"
+      ],
+      "whois": "whois.rotld.ro",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "rs",
+        "co.rs",
+        "org.rs",
+        "edu.rs",
+        "in.rs"
+      ],
+      "whois": "whois.rnids.rs",
+      "available": [
+        "%ERROR:103"
+      ]
+    },
+    {
+      "tlds": [
+        "ru",
+        "su"
+      ],
+      "whois": "whois.ripn.net",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "ru.com"
+      ],
+      "whois": "whois.centralnic.com",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ],
+      "note": "Was whois.verisign-grs.com, which does not serve .ru.com and answers 'No match for' to every query."
+    },
+    {
+      "tlds": [
+        "sa",
+        "com.sa",
+        "net.sa",
+        "med.sa",
+        "sch.sa",
+        "org.sa",
+        "edu.sa",
+        "gov.sa",
+        "pub.sa"
+      ],
+      "whois": "whois.nic.net.sa",
+      "available": [
+        "No Match for"
+      ]
+    },
+    {
+      "tlds": [
+        "sale"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "sc"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "science"
+      ],
+      "whois": "whois.nic.science",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "scot"
+      ],
+      "whois": "whois.nic.scot",
+      "available": [
+        "no matching objects found"
+      ]
+    },
+    {
+      "tlds": [
+        "se"
+      ],
+      "whois": "whois.iis.se",
+      "available": [
+        "not found"
+      ]
+    },
+    {
+      "tlds": [
+        "security"
+      ],
+      "whois": "whois.nic.security",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "sex"
+      ],
+      "whois": "whois.nic.sex",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "sh"
+      ],
+      "whois": "whois.nic.sh",
+      "available": [
+        "Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "shiksha"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "shop"
+      ],
+      "rdap": [
+        "https://rdap.gmoregistry.net/rdap/domain/"
+      ],
+      "available": [
+        "\"errorCode\""
+      ],
+      "note": "GMO retired port 43 on 2026-05-01; whois.nic.shop only returns a notice pointing at this RDAP base URL. RDAP error bodies always carry an errorCode member (RFC 9083); a bare 404 also matched object ids and phone numbers in a registered record."
+    },
+    {
+      "tlds": [
+        "shopping"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "si"
+      ],
+      "whois": "whois.arnes.si",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "site"
+      ],
+      "whois": "whois.nic.site",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ],
+      "note": "Was whois.centralnic.com, which reports registered .site domains as not found."
+    },
+    {
+      "tlds": [
+        "sk"
+      ],
+      "whois": "whois.sk-nic.sk",
+      "available": [
+        "Domain not found"
+      ]
+    },
+    {
+      "tlds": [
+        "software"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "space"
+      ],
+      "whois": "whois.nic.space",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "spb.ru",
+        "msk.ru"
+      ],
+      "whois": "whois.relcom.ru",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "st"
+      ],
+      "whois": "whois.nic.st",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "store"
+      ],
+      "whois": "whois.nic.store",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "stream"
+      ],
+      "whois": "whois.nic.stream",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "studio"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "study"
+      ],
+      "whois": "whois.nic.study",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "sucks"
+      ],
+      "whois": "whois.nic.sucks",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "swiss"
+      ],
+      "whois": "whois.nic.swiss",
+      "available": [
+        "The queried object does not exist: no matching objects found"
+      ]
+    },
+    {
+      "tlds": [
+        "sx"
+      ],
+      "whois": "whois.sx",
+      "available": [
+        "Not found:"
+      ]
+    },
+    {
+      "tlds": [
+        "sydney"
+      ],
+      "whois": "whois.nic.sydney",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "tc"
+      ],
+      "whois": "whois.nic.tc",
+      "available": [
+        "No Object Found"
+      ]
+    },
+    {
+      "tlds": [
+        "tech"
+      ],
+      "whois": "whois.nic.tech",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "tel"
+      ],
+      "whois": "whois.nic.tel",
+      "available": [
+        "no matching objects found"
+      ]
+    },
+    {
+      "tlds": [
+        "tf"
+      ],
+      "whois": "whois.nic.tf",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "theatre"
+      ],
+      "whois": "whois.nic.theatre",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "tj"
+      ],
+      "whois": "whois.nic.tj",
+      "available": [
+        "No match"
+      ]
+    },
+    {
+      "tlds": [
+        "tk"
+      ],
+      "whois": "whois.dot.tk",
+      "available": [
+        "domain name not known"
+      ]
+    },
+    {
+      "tlds": [
+        "tm"
+      ],
+      "whois": "whois.nic.tm",
+      "available": [
+        "is available for purchase"
+      ]
+    },
+    {
+      "tlds": [
+        "to"
+      ],
+      "rdap": [
+        "https://rdap.tonicregistry.to/rdap/domain/"
+      ],
+      "available": [
+        "Not Found"
+      ]
+    },
+    {
+      "tlds": [
+        "top"
+      ],
+      "whois": "whois.nic.top",
+      "available": [
+        "The queried object does not exist"
+      ]
+    },
+    {
+      "tlds": [
+        "tr"
+      ],
+      "whois": "whois.trabis.gov.tr",
+      "available": [
+        "No match found for"
+      ],
+      "note": "TRABIS took .tr over from Middle East Technical University in 2022."
+    },
+    {
+      "tlds": [
+        "trade"
+      ],
+      "whois": "whois.nic.trade",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "travel"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "tube"
+      ],
+      "whois": "whois.nic.tube",
+      "available": [
+        "no matching objects found"
+      ]
+    },
+    {
+      "tlds": [
+        "tv"
+      ],
+      "whois": "whois.nic.tv",
+      "available": [
+        "No Data Found"
+      ],
+      "thin": true
+    },
+    {
+      "tlds": [
+        "tw"
+      ],
+      "whois": "whois.twnic.net.tw",
+      "available": [
+        "No Found"
+      ]
+    },
+    {
+      "tlds": [
+        "ua"
+      ],
+      "whois": "whois.ua",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "uk",
+        "co.uk",
+        "net.uk",
+        "org.uk",
+        "ltd.uk",
+        "plc.uk",
+        "me.uk"
+      ],
+      "whois": "whois.nic.uk",
+      "available": [
+        "No match"
+      ]
+    },
+    {
+      "tlds": [
+        "uno"
+      ],
+      "whois": "whois.nic.uno",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "us"
+      ],
+      "whois": "whois.nic.us",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "vc"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "vet"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "vg"
+      ],
+      "whois": "whois.nic.vg",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "video"
+      ],
+      "rdap": [
+        "https://rdap.identitydigital.services/rdap/domain/"
+      ],
+      "available": [
+        "Object not found"
+      ]
+    },
+    {
+      "tlds": [
+        "vip"
+      ],
+      "whois": "whois.nic.vip",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "voting"
+      ],
+      "whois": "whois.nic.voting",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "wales"
+      ],
+      "rdap": [
+        "https://rdap.nominet.uk/wales/domain/"
+      ],
+      "available": [
+        "not found"
+      ]
+    },
+    {
+      "tlds": [
+        "web.za"
+      ],
+      "whois": "web-whois.registry.net.za",
+      "available": [
+        "Available"
+      ]
+    },
+    {
+      "tlds": [
+        "webcam"
+      ],
+      "whois": "whois.nic.webcam",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "website"
+      ],
+      "whois": "whois.nic.website",
+      "available": [
+        "available for registration"
+      ]
+    },
+    {
+      "tlds": [
+        "wf"
+      ],
+      "whois": "whois.nic.wf",
+      "available": [
+        "No entries found"
+      ]
+    },
+    {
+      "tlds": [
+        "wiki"
+      ],
+      "whois": "whois.nic.wiki",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "win"
+      ],
+      "whois": "whois.nic.win",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "work"
+      ],
+      "whois": "whois.nic.work",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "ws"
+      ],
+      "whois": "whois.website.ws",
+      "available": [
+        "The queried object does not exist"
+      ]
+    },
+    {
+      "tlds": [
+        "xxx"
+      ],
+      "whois": "whois.nic.xxx",
+      "available": [
+        "No Data Found"
+      ]
+    },
+    {
+      "tlds": [
+        "xyz"
+      ],
+      "whois": "whois.nic.xyz",
+      "available": [
+        "DOMAIN NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "yt"
+      ],
+      "whois": "whois.nic.yt",
+      "available": [
+        "NOT FOUND"
+      ]
+    },
+    {
+      "tlds": [
+        "za.net",
+        "za.org"
+      ],
+      "rdap": [
+        "http://www.za.net/cgi-bin/whois.cgi?domain="
+      ],
+      "available": [
+        "No such domain"
+      ]
+    }
+  ]
+}

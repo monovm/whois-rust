@@ -1,0 +1,7 @@
+# The one deviation from the defaults: 100 columns rather than 100 for code and a
+# narrower reflow for comments, so a doc comment explaining *why* something is the way
+# it is does not have to be broken up to say it.
+#
+# Comment-related options (comment_width, wrap_comments) are nightly-only, so comment
+# width is a convention here rather than something rustfmt enforces.
+max_width = 100
