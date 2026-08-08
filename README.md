@@ -29,13 +29,13 @@ if let Some(record) = &lookup.record {
 
 ```toml
 [dependencies]
-monovm-whois-rust = "0.1"
+monovm-whois-rust = "1"
 ```
 
 The library is imported as `monovm_whois`. Async instead of blocking:
 
 ```toml
-monovm-whois-rust = { version = "0.1", default-features = false, features = ["async", "rdap", "parser"] }
+monovm-whois-rust = { version = "1", default-features = false, features = ["async", "rdap", "parser"] }
 ```
 
 The command line tool (installs the `monovm-whois` binary):

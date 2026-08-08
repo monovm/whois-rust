@@ -6,7 +6,7 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
-## [0.1.0] — 2026-08-05
+## [1.0.0] — 2026-08-08
 
 First release. A ground-up Rust design for WHOIS and RDAP lookups with
 availability detection you can audit.
@@ -135,5 +135,5 @@ zero answers wrong in either run. The five that do not answer are reported as er
 two rate-limited, one refusing connections, and `.za`, for which no server could be
 verified from here.
 
-[Unreleased]: https://github.com/monovm/whois-rust/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/monovm/whois-rust/releases/tag/v0.1.0
+[Unreleased]: https://github.com/monovm/whois-rust/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/monovm/whois-rust/releases/tag/v1.0.0
