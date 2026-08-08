@@ -135,5 +135,5 @@ zero answers wrong in either run. The five that do not answer are reported as er
 two rate-limited, one refusing connections, and `.za`, for which no server could be
 verified from here.
 
-[Unreleased]: https://github.com/monovm/whois-rs/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/monovm/whois-rs/releases/tag/v0.1.0
+[Unreleased]: https://github.com/monovm/whois-rust/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/monovm/whois-rust/releases/tag/v0.1.0
