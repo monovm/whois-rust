@@ -1,10 +1,10 @@
 [package]
-name = "monovm-whois"
+name = "monovm-whois-rust"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.74"
 description = "Domain WHOIS and RDAP lookups with availability detection, structured record parsing, referral chasing, caching and rate limiting."
-documentation = "https://docs.rs/monovm-whois"
+documentation = "https://docs.rs/monovm-whois-rust"
 repository = "https://github.com/monovm/whois-rust"
 homepage = "https://github.com/monovm/whois-rust"
 license = "MIT"

@@ -1,8 +1,8 @@
-# monovm-whois
+# monovm-whois-rust
 
-[![crates.io](https://img.shields.io/crates/v/monovm-whois.svg)](https://crates.io/crates/monovm-whois)
-[![docs.rs](https://docs.rs/monovm-whois/badge.svg)](https://docs.rs/monovm-whois)
-[![license](https://img.shields.io/crates/l/monovm-whois.svg)](LICENSE)
+[![crates.io](https://img.shields.io/crates/v/monovm-whois-rust.svg)](https://crates.io/crates/monovm-whois-rust)
+[![docs.rs](https://docs.rs/monovm-whois-rust/badge.svg)](https://docs.rs/monovm-whois-rust)
+[![license](https://img.shields.io/crates/l/monovm-whois-rust.svg)](LICENSE)
 
 Domain WHOIS and RDAP lookups for Rust, with availability detection you can audit.
 
@@ -29,19 +29,19 @@ if let Some(record) = &lookup.record {
 
 ```toml
 [dependencies]
-monovm-whois = "0.1"
+monovm-whois-rust = "0.1"
 ```
 
-Async instead of blocking:
+The library is imported as `monovm_whois`. Async instead of blocking:
 
 ```toml
-monovm-whois = { version = "0.1", default-features = false, features = ["async", "rdap", "parser"] }
+monovm-whois-rust = { version = "0.1", default-features = false, features = ["async", "rdap", "parser"] }
 ```
 
-The command line tool:
+The command line tool (installs the `monovm-whois` binary):
 
 ```sh
-cargo install monovm-whois --features cli
+cargo install monovm-whois-rust --features cli
 ```
 
 ## The problem this crate is about
